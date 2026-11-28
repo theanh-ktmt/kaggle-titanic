@@ -8,7 +8,7 @@ A reproducible, local-first study of feature engineering and model evaluation.
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-modeling-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
-[Setup](#setup) &middot; [Models](#models) &middot; [Data](#data--preprocessing) &middot; [Results](#experiments--results) &middot; [Concepts](docs/concepts.md)
+[Setup](#setup) &middot; [Models](#models) &middot; [Data](#data--preprocessing) &middot; [Results](#experiments--results) &middot; [Concepts](docs/README.md)
 
 </div>
 
