@@ -4,9 +4,7 @@
 
 For passenger $i$, the input is a feature vector $x_i$ and the label is survival status:
 
-$$
-y_i = \begin{cases}1 & \text{survived}\\0 & \text{did not survive}\end{cases}
-$$
+$$y_i=1$$ for a survivor, and $y_i=0$ otherwise.
 
 This is **binary classification**: estimate whether an observation belongs to one of two classes, or estimate its probability of belonging to each class. The labeled training file is used to learn; the competition test file has no `Survived` labels and is used only to create Kaggle predictions.
 

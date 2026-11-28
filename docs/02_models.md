@@ -16,11 +16,11 @@ A coefficient $w_j$ changes the model's score when feature $j$ changes. In this 
 
 ## Decision Trees and Random Forest
 
-A decision tree repeatedly splits rows using rules such as a rule about whether `Pclass` equals 1 or a rule about whether `Fare` exceeds a threshold It can capture non-linear patterns and interactions, for example that the effect of passenger class may differ by sex.
+A decision tree repeatedly splits rows, for example by separating first-class passengers or fares above a threshold. It can capture non-linear patterns and interactions, such as passenger class having different effects for different sexes.
 
 A Random Forest trains many trees using bootstrap samples (rows sampled with replacement) and random subsets of features. For classification, it can combine trees by majority vote:
 
-$$\hat y = \operatorname{mode}(T_1(x),T_2(x),\ldots,T_M(x))$$
+$$\hat y = \mathrm{mode}(T_1(x),T_2(x),\ldots,T_M(x))$$
 
 where $T_m$ is tree $m$ and $M$ is the number of trees. Averaging many varied trees makes the result less sensitive to one particular tree. **Extra Trees** adds more randomness when selecting split thresholds, which can make the trees even less similar.
 
@@ -28,7 +28,7 @@ where $T_m$ is tree $m$ and $M$ is the number of trees. Averaging many varied tr
 
 An SVM seeks a boundary that separates the classes with a margin around it. The RBF kernel measures similarity between two feature vectors:
 
-$$K(x,x') = \exp\left(-\gamma\lVert x-x'\rVert^2\right)$$
+$$K(x,x') = \exp\left(-\gamma\| x-x'\|^2\right)$$
 
 - `C` controls the trade-off between a wide margin and classification mistakes on training data. Large `C` pushes the model to fit training rows more closely and may overfit.
 - `gamma` controls how local the similarity is. Large `gamma` can create a very flexible boundary; small `gamma` creates a smoother one.

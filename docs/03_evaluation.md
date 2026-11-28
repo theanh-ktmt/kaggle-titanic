@@ -4,7 +4,7 @@
 
 Accuracy is the fraction of predictions that match the true labels:
 
-$$\text{Accuracy} = \frac{1}{n}\sum_{i=1}^{n}\mathbf{1}(\hat y_i=y_i) = \frac{TP+TN}{TP+TN+FP+FN}$$
+$$\mathrm{Accuracy} = \frac{1}{n}\sum_{i=1}^{n}\mathbf{1}(\hat y_i=y_i) = \frac{TP+TN}{TP+TN+FP+FN}$$
 
 $TP$ and $TN$ are correctly predicted survivors and non-survivors; $FP$ and $FN$ are the two kinds of mistake. Higher is better, and accuracy is the Titanic competition metric. Accuracy gives both mistake types equal weight, so a confusion matrix is useful for seeing which class the model gets wrong.
 
