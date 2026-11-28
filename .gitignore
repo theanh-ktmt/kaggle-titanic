@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.kaggle/
+**/kaggle.json
+
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+submissions/*
+!submissions/.gitkeep
