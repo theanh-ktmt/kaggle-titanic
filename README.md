@@ -49,13 +49,13 @@ Competition data and generated CSVs are excluded from Git.
 </thead>
 <tbody>
 <tr><td>Logistic regression + <code>Title</code></td><td align="center"><strong>0.8034</strong></td><td align="center">0.8303 +/- 0.0275</td><td align="center"><strong>0.76794</strong></td></tr>
-<tr><td>Random Forest + <code>Title</code></td><td align="center">0.7978</td><td align="center">0.8438 +/- 0.0248</td><td align="center">-</td></tr>
-<tr><td>Tuned Random Forest</td><td align="center">0.7978</td><td align="center">0.8421 +/- 0.0249</td><td align="center">-</td></tr>
+<tr><td>Random Forest + <code>Title</code></td><td align="center">0.7978</td><td align="center">0.8438 +/- 0.0248</td><td align="center">0.75598</td></tr>
+<tr><td>Tuned Random Forest</td><td align="center">0.7978</td><td align="center">0.8421 +/- 0.0249</td><td align="center">0.76315</td></tr>
 <tr><td>RF-weighted soft voting</td><td align="center">0.7978</td><td align="center">0.8449 +/- 0.0240</td><td align="center">0.76076</td></tr>
 </tbody>
 </table>
 
-`Title` improved logistic regression over the core-feature holdout baseline (0.7809). Family, cabin, ticket, and age-derived features did not improve the selected Random Forest. Numbered scripts in [`exps/`](exps/) preserve the experiment trail; [`eda.ipynb`](eda.ipynb) contains the exploratory analysis.
+`Title` improved logistic regression over the core-feature holdout baseline (0.7809). Family, cabin, ticket, and age-derived features did not improve the selected Random Forest. See [`exps/README.md`](exps/README.md) for the rationale and results of each experiment; [`eda.ipynb`](eda.ipynb) contains the exploratory analysis.
 
 ## Project layout
 

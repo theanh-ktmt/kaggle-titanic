@@ -1,4 +1,4 @@
-﻿"""Train the selected Titanic candidates on all labeled data and write submissions."""
+"""Train four Titanic candidates on all labeled data and write submissions."""
 
 from pathlib import Path
 
@@ -65,8 +65,22 @@ def main() -> None:
         ),
         scale_numeric=False,
     )
+    tuned_forest = make_pipeline(
+        RandomForestClassifier(
+            n_estimators=600,
+            min_samples_split=5,
+            min_samples_leaf=3,
+            max_features="sqrt",
+            max_depth=None,
+            random_state=42,
+            n_jobs=-1,
+        ),
+        scale_numeric=False,
+    )
     candidates = {
         "submission_logistic_title.csv": logistic,
+        "submission_random_forest_title.csv": forest,
+        "submission_random_forest_tuned.csv": tuned_forest,
         "submission_soft_vote_rf_weighted.csv": VotingClassifier(
             estimators=[("logistic", logistic), ("random_forest", forest)],
             voting="soft",
